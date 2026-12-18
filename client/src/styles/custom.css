@@ -1,0 +1,117 @@
+/* LAMB Brand & UI Styles (migrated and cleaned up from original style.css) */
+:root {
+  --lamb-navy: #081b2d;
+  --lamb-royal: #0000a0;
+  --lamb-amber: #f7ad31;
+  --lamb-badge-bg: #e3f2fd;
+  --lamb-bg-soft: #f8fafc;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--lamb-bg-soft);
+  color: #1e293b;
+}
+
+.logo-text {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--lamb-navy);
+}
+
+.my-btn {
+  padding: 6px 14px;
+  font-size: 14px;
+}
+
+.get-hired {
+  color: var(--lamb-royal);
+}
+
+.my-badge {
+  background-color: var(--lamb-badge-bg);
+}
+
+.welcome-message {
+  color: var(--lamb-royal);
+}
+
+.hero-illustration {
+  max-height: 420px;
+}
+
+.feature-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+}
+
+.nav-search-form {
+  width: 100%;
+  max-width: 340px;
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: 600;
+  color: var(--lamb-royal);
+}
+
+/* Resume live preview & PDF print styles */
+.resume-preview-sheet {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 2rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #1e293b;
+}
+
+.resume-preview-sheet h2 {
+  color: var(--lamb-navy);
+}
+
+.resume-section-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--lamb-royal);
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.25rem;
+  margin-top: 1.1rem;
+  margin-bottom: 0.65rem;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+
+  nav.navbar,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .print-full-width {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+  }
+
+  .resume-preview-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+}
